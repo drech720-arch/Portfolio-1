@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact – Votre Nom</title>
+  <meta name="description" content="Portfolio de Votre Nom, étudiant en génie informatique.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="conteneur">
+      <a class="logo" href="index.html">&lt;VN/&gt;</a>
+      <nav aria-label="Navigation principale"><ul><li><a href="index.html">Accueil</a></li><li><a href="apropos.html">À propos</a></li><li><a href="competences.html">Compétences</a></li><li><a href="projets.html">Projets</a></li><li><a href="contact.html" aria-current="page">Contact</a></li></ul></nav>
+    </div>
+  </header>
+  <main>
+    <section>
+      <div class="conteneur">
+        <h2 class="apparait">Contact</h2>
+        <p class="apparait" style="--delai:.1s">Un projet, un stage, une question ? Écrivez-moi.</p>
+        <ul class="liens-sociaux apparait" style="--delai:.2s">
+          <li><a href="mailto:prenom.nom@email.com">E-mail</a></li>
+          <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></li>
+        </ul>
+        <!-- Formulaire purement visuel : aucun envoi, aucun traitement -->
+        <form class="apparait" style="--delai:.3s" onsubmit="return false">
+          <label>Nom <input type="text" placeholder="Votre nom"></label>
+          <label>E-mail <input type="email" placeholder="vous@email.com"></label>
+          <label>Message <textarea rows="5" placeholder="Votre message"></textarea></label>
+          <button class="btn" type="button">Envoyer</button>
+          <p class="note">Formulaire statique : utilisez les liens ci-dessus pour me joindre.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer><div class="conteneur">© 2026 Votre Nom – Portfolio réalisé en HTML5 et CSS3</div></footer>
+</body>
+</html>
